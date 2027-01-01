@@ -1,0 +1,140 @@
+@charset "UTF-8";
+
+* {
+    margin: 0;
+}
+
+@font-face {
+    font-family: pizza;
+    src: url(../font/playfair.ttf);
+}
+
+@font-face {
+    font-family: personal;
+    src: url(../font/personal.otf);
+}
+  
+:root {
+    --color1: #e6b55ce0;
+    --color2: #d4af69;
+    --color3: #583a06e0;
+}
+
+header {
+    background-image: linear-gradient(to bottom, var(--color3), var(--color2), rgba(235, 192, 112, 0.74));
+    padding: 15px;
+    box-shadow: 8px 3px 6px rgba(0, 0, 0, 0.342);
+}
+
+p {
+    text-align: justify;
+}
+
+main p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 13px 0px;
+    line-height: 1.8em;
+    padding: 0px 5px;
+
+}
+
+header > .logo {
+    display: block;
+margin: auto;
+width: 270px;
+height: 270px;
+margin-bottom: 15px;
+}
+
+body {
+    background-color: var(--color2);
+}
+
+header > p {
+    text-align: center;
+    font-family: personal;
+    font-size: 1.7em;
+    margin-bottom: 10px;
+    margin-top: -10px;
+}
+ 
+nav > a {
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+    transition-duration: .3s;
+    border-radius: 10px;
+    font-size: 1.2em;
+}
+
+nav > a:hover {
+   background-color: rgba(255, 255, 0, 0.281);
+}
+ main {
+    background-color: white;
+    display: block;
+    height: 2043px;
+    width: 1120px;
+    margin: auto;
+    box-shadow: 3px 8px 6px rgba(0, 0, 0, 0.288);
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+ }
+
+ h1, h2 {
+    padding: 5px 5px;
+    font-family: pizza;
+ }
+
+ h2 {
+   text-align: center;
+ }
+
+ main img {
+    max-width: 350px;
+    display: block;
+    margin: auto;
+    margin-top: 10px;
+    margin-bottom: 10px;
+ }
+ 
+footer > h3 {
+    padding: 5px 5px;
+    text-align: center;
+}
+ul {
+   text-decoration-style: none;
+}
+
+.atend {
+    text-align: center;
+}
+
+li {
+    padding-bottom: 15px;
+}
+ footer > h3 {
+    padding-left: 10px;
+ }
+
+ main .apresent {
+    max-width: 750px;
+    min-width: 300px;
+    margin-left: 170px;
+ }
+
+ main .um {
+    text-align: center;
+ }
+
+ main .walpapper {
+    background-image: url(../imagens/fotopizza.jpg);
+    padding-bottom: 50px;
+    color: white;
+    font-size: x-large;
+ }
+
+
+
+
+

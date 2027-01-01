@@ -1,0 +1,41 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: Sans;
+    src: url(font/Source\ Sans\ 3.ttf);
+    font-weight: 400;
+}
+
+body {
+    font-family: 'Sans';
+    background-image: linear-gradient(to top, #733F2D, #A67153,#D99962, #D99F59);
+    background-attachment: fixed
+}
+
+main {
+    background-color: rgba(255, 255, 255, 0.658);
+    height: 6200px;
+    width: 1610px;
+    margin: auto;
+    border-radius: 20px;
+   padding: 10px;
+}
+
+h1 {
+    text-align: center;
+}
+#p1,#p2 {
+    text-align: justify;
+}
+
+img {
+    margin: 0 auto;
+    display: block;
+    border-radius: 10px;
+}
+
+p {
+    text-align: center;
+}
+
+

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>midias</title>
+</head>
+<body>
+    <h1>imagens dinamicas</h1>
+    <picture>
+        <source media="(max-width: 650px)" srcset="imagens/imgp.png" type="image/png">
+        <source media="(max-width: 1050px)" srcset="imagens/imgm.png" type="image/png">
+        <img src="imagens/imgg.png" alt="Flexível">
+        
+    </picture>
+    <h1>carregue seu audio aqui</h1>
+    <audio preload="metadata" controls autoplay loop>
+        <source src="midia/lulakkkk.mp3" type="audio/mpeg">
+        <source src="midia/lulakkkk.ogg" type="audio/ogg">
+        <source src="midia/lulakkkk.wav" type="audio/wav">
+    </audio>
+</body>
+</html>

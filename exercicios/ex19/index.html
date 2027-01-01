@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+           div:hover {
+            color: blueviolet;
+           }
+
+           div > p {
+            display: none;
+           }
+
+           div:hover > p {
+            display: block;
+           }
+
+           a {
+            text-decoration: none;
+           }
+
+           a:hover {
+            color:aqua;
+            text-decoration: underline;
+           }
+
+           a::after {
+            content: '†';
+           }
+
+           a::before {
+            content: '†';
+           }
+
+           a:active {
+            color: beige;
+           }
+
+           a:visited {
+            color: rgba(100, 148, 237, 0.699);
+           }
+    </style>
+</head>
+<body>
+    <h1>pseudo-class:hover
+        e pseudo-elements e mais funçoes.
+    </h1>
+    <p>passe o mouse abaixo</p>
+    <div>
+        palavra magica: pouse o mouse aqui para revelar a palvra
+
+        <p>palavra</p>
+    </div>
+
+    <ul>
+        <li><a href="https://www.youtube.com/watch?v=1IveDEC2WQI&list=RDMM1IveDEC2WQI&start_radio=1" target="_blank" rel="external">Youtube</a></li>
+    </ul>
+
+    
+</body>
+</html>
